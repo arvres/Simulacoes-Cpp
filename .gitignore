@@ -1,1 +1,22 @@
-.vscode
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compiled binaries & artifacts
+*.exe
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+
+# OS files
+.DS_Store
+Thumbs.db
