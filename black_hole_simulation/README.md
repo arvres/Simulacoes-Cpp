@@ -19,16 +19,15 @@ Simulação física e visual interativa em **C++17** e **OpenGL / GLFW** que mod
 ## Estrutura do Projeto
 
 ```text
-testesAvancados/
+root/
 ├── .gitignore                        # Ignora pastas de build, binários e configurações locais
-├── README.md                         # Documentação completa e guia de instalação
+├── README.md                         # Documentação completa do repositório
 ├── .vscode/
 │   └── settings.json                 # Aponta o CMake Tools diretamente para black_hole_simulation/
 └── black_hole_simulation/
     ├── CMakeLists.txt                # Build multiplataforma (Windows/Linux/macOS) com fallback GLFW 3.4
     ├── main.cpp                      # Motor físico, lente gravitacional, renderizador OpenGL e HUD
-    └── README.md                     # Cópia da documentação na pasta do código-fonte
-```
+    └── README.md                     # Documentação completa do projeto
 
 ---
 
@@ -53,7 +52,8 @@ testesAvancados/
    * Ou utilize sua instalação existente do **MinGW-w64** e **CMake** adicionados à variável de ambiente `PATH` do Windows.
 2. **Compile o projeto** no PowerShell, CMD ou Git Bash:
    ```bash
-   cd testesAvancados/black_hole_simulation
+   git clone https://github.com/arvres/Simulacoes-Cpp
+   cd black_hole_simulation/
    mkdir build
    cd build
    cmake -G "MinGW Makefiles" ..
@@ -70,11 +70,12 @@ testesAvancados/
 * **No VS Code:** Abra a pasta raiz `testesAvancados`. O arquivo `.vscode/settings.json` já configura `cmake.sourceDirectory` automaticamente. Selecione seu kit (`GCC / MinGW` ou `Visual Studio`) na barra inferior e clique em **Build / Run**.
 * **Via terminal MSVC (Developer Command Prompt):**
   ```bat
-  cd testesAvancadoslack_hole_simulation
+  git clone https://github.com/arvres/Simulacoes-Cpp
+  cd ./black_hole_simulation
   mkdir build && cd build
   cmake ..
   cmake --build . --config Release
-  Releaselack_hole_simulation.exe
+  Release black_hole_simulation.exe
   ```
 
 ---
@@ -101,7 +102,7 @@ testesAvancados/
 
 2. **Compile e execute:**
    ```bash
-   cd testesAvancados/black_hole_simulation
+   cd ./black_hole_simulation
    mkdir -p build && cd build
    cmake ..
    cmake --build . -j
