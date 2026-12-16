@@ -10,7 +10,8 @@ Coleção de simulações computacionais desenvolvidas em **C++**, explorando f�
 
 ## 🧪 Simulações Disponíveis
 
-| Projeto | Conceito / Modelo | Bibliotecas | Status |
+| Projeto | Conceito / Modelo | Tecnologias | Status |
 | :--- | :--- | :--- | :---: |
-| *Black-Hole-Simulation* | Demonstraçao da física e por visualizaçao em tempo real de um buraco negro |  GLFW 3.3+ / OpenGL 2.1+ | ✅ Concluído |
-| *Atomic Lab* | Simulador físico interativo de átomos |  GLFW 3.4+ / OpenGL 3.3+ / Dear ImGui | ✅ Concluído |
+| *Black-Hole-Simulation* | Demonstraçao da física e por visualizaçao em tempo real de um buraco negro |  GLFW 3.3+ / OpenGL 2.1+ / MSYS2 UCRT64 | ✅ Concluído |
+| *Atomic Lab* | Simulador físico interativo de átomos |  GLFW 3.4+ / OpenGL 3.3+ / Dear ImGui / MSYS2 UCRT64 | ✅ Concluído |
+| *LorenzChaos* | Demonstração do Caos Determinístico de Edward Lorenz | OpenCV 5 / MSYS2 UCRT64 | ✅ Concluído |
